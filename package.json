@@ -2,9 +2,9 @@
   "name": "quiz-backend",
   "version": "1.0.0",
   "description": "Web quiz application backend",
-  "main": "index.js",
+  "main": "./dist/index.js",
   "scripts": {
-    "start": "nodemon ./dist/index.js",
+    "start": "node init && nodemon ./dist/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Ademola Sodiq",
@@ -29,6 +29,7 @@
     "helmet": "^6.1.5",
     "mongoose": "^7.0.3",
     "morgan": "^1.10.0",
+    "node-fetch": "^3.3.2",
     "nodemon": "^2.0.22"
   }
 }
